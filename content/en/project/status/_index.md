@@ -18,6 +18,12 @@ aliases:
 
 Each year we publish a Medley Interlisp Annual Report summarizing the project's accomplishments and ongoing work. Find them all under [Annual Reports](reports/), including the most current report.
 
+## November 2026 Computer Conservation Society event
+
+On November 19, 2026 Steve Kaisler gave the lecture "Lisp Machines: Hardware and Software Architecture Influence" at a [Computer Conservation Society](https://www.computerconservationsociety.org) event in London. Kaisler also covered Xerox Lisp Machines running Interlisp-D. The recording is available here.
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/lnhxWq4VIZg?si=QIbQ3_owOYbC57uW" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+
 ## Near FM interview with Larry Masinter and Frank Halasz
 
 In June of 2026 Patrick Domanico published a [writeup on his interview with Larry Masinter and Frank Halasz](https://www.patrickdomanico.com/bpm/2026/06/16/inventing-the-future-one-lisp-machine-at-a-time). Domanico hosted the interview in the March 10, 2025 episode of his show *Do You Speak Tech?* at Near FM community radio in Dublin.
