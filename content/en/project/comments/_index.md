@@ -17,6 +17,8 @@ Various individuals have written thoughts on Interlisp and the Medley project; t
 
 ## News Articles and Reporting
 
+- [Lisp machines refuse to stay consigned to the parentheses of history](https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377) posted to [The Register](https://www.theregister.com) by Liam Proven
+_Interlisp gained some significant new programs just days after The Register published that article. The [late great Doug Lenat](https://www.theregister.com/software/2023/09/04/x-may-train-its-ai-models-on-your-social-media-posts/533903), founder of one of the most ambitious symbolic AI efforts ever, the continuing [Cyc Project](https://cyc.com), achieved his early fame for two pioneering symbolic AI projects. They're famous enough that both have their own Wikipedia articles: [Artificial Mathematician](https://en.wikipedia.org/wiki/Automated_Mathematician), or "AM" for short, and Eurisko._
 - [War of the workstations: How the lowest bidders shaped today's tech landscape](https://www.theregister.com/2023/12/25/the_war_of_the_workstations/) posted to [The Register](https://www.theregister.com) by Liam Proven
 _There were several big vendors of Lisp machines. As [we covered recently](https://www.theregister.com/2023/11/23/medley_interlisp_revival/), Xerox sold them, and its Lisp OS is now FOSS._
 
