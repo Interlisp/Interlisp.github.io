@@ -20,9 +20,7 @@ Each year we publish a Medley Interlisp Annual Report summarizing the project's 
 
 ## November 2026 Computer Conservation Society event
 
-On November 19, 2026 Steve Kaisler gave the lecture "Lisp Machines: Hardware and Software Architecture Influence" at a [Computer Conservation Society](https://www.computerconservationsociety.org) event in London. Kaisler also covered Xerox Lisp Machines running Interlisp-D. The recording is available here.
-
-<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/lnhxWq4VIZg?si=QIbQ3_owOYbC57uW" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+On November 19, 2026 Steve Kaisler gave the lecture "[Lisp Machines: Hardware and Software Architecture Influence](https://www.youtube.com/watch?v=lnhxWq4VIZg)" at a [Computer Conservation Society](https://www.computerconservationsociety.org) event in London. Kaisler also covered Xerox Lisp Machines running Interlisp-D.
 
 ## Near FM interview with Larry Masinter and Frank Halasz
 
